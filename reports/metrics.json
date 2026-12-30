@@ -1,0 +1,216 @@
+{
+  "audit": {
+    "source_rows": 8080,
+    "duplicate_rows": 80,
+    "conflicting_ids": 0,
+    "excluded_records": 0,
+    "customers": 8000,
+    "missing": {
+      "HourSpendOnApp": 120,
+      "OrderCount": 80,
+      "CashbackAmount": 50,
+      "PreferredPaymentMode": 70
+    }
+  },
+  "numeric_profile": {
+    "HourSpendOnApp": {
+      "observed": 7880,
+      "q1": 1.6,
+      "median": 2.7,
+      "q3": 3.9,
+      "outside_fences": 0
+    },
+    "NumberOfDeviceRegistered": {
+      "observed": 8000,
+      "q1": 2.0,
+      "median": 3.0,
+      "q3": 4.0,
+      "outside_fences": 0
+    },
+    "SatisfactionScore": {
+      "observed": 8000,
+      "q1": 2.0,
+      "median": 3.0,
+      "q3": 4.0,
+      "outside_fences": 0
+    },
+    "NumberOfAddress": {
+      "observed": 8000,
+      "q1": 3.0,
+      "median": 5.0,
+      "q3": 8.0,
+      "outside_fences": 0
+    },
+    "Complain": {
+      "observed": 8000,
+      "q1": 0.0,
+      "median": 0.0,
+      "q3": 0.0,
+      "outside_fences": 1199
+    },
+    "OrderAmountHikeFromLastYear": {
+      "observed": 8000,
+      "q1": 15.0,
+      "median": 20.1,
+      "q3": 25.0,
+      "outside_fences": 0
+    },
+    "CouponUsed": {
+      "observed": 8000,
+      "q1": 3.0,
+      "median": 8.0,
+      "q3": 12.0,
+      "outside_fences": 0
+    },
+    "OrderCount": {
+      "observed": 7920,
+      "q1": 13.0,
+      "median": 26.0,
+      "q3": 38.0,
+      "outside_fences": 0
+    },
+    "CashbackAmount": {
+      "observed": 7950,
+      "q1": 88.88499999999999,
+      "median": 173.91,
+      "q3": 261.11,
+      "outside_fences": 39
+    }
+  },
+  "churned": 1377,
+  "prevalence": 0.172125,
+  "average_precision": 0.16268257815001608,
+  "roc_auc": 0.47826180874707547,
+  "queues": [
+    {
+      "percent": 5,
+      "contacted": 400,
+      "churned": 58,
+      "precision": 0.145,
+      "recall": 0.04212055192447349,
+      "random_expected": 68.85,
+      "lift": 0.84241103848947
+    },
+    {
+      "percent": 10,
+      "contacted": 800,
+      "churned": 118,
+      "precision": 0.1475,
+      "recall": 0.08569353667392883,
+      "random_expected": 137.7,
+      "lift": 0.8569353667392884
+    },
+    {
+      "percent": 15,
+      "contacted": 1200,
+      "churned": 173,
+      "precision": 0.14416666666666667,
+      "recall": 0.12563543936092955,
+      "random_expected": 206.55,
+      "lift": 0.8375695957395304
+    },
+    {
+      "percent": 20,
+      "contacted": 1600,
+      "churned": 232,
+      "precision": 0.145,
+      "recall": 0.16848220769789396,
+      "random_expected": 275.4,
+      "lift": 0.84241103848947
+    },
+    {
+      "percent": 25,
+      "contacted": 2000,
+      "churned": 309,
+      "precision": 0.1545,
+      "recall": 0.22440087145969498,
+      "random_expected": 344.25,
+      "lift": 0.8976034858387799
+    },
+    {
+      "percent": 30,
+      "contacted": 2400,
+      "churned": 380,
+      "precision": 0.15833333333333333,
+      "recall": 0.27596223674655046,
+      "random_expected": 413.1,
+      "lift": 0.9198741224885015
+    },
+    {
+      "percent": 40,
+      "contacted": 3200,
+      "churned": 522,
+      "precision": 0.163125,
+      "recall": 0.3790849673202614,
+      "random_expected": 550.8,
+      "lift": 0.9477124183006537
+    },
+    {
+      "percent": 50,
+      "contacted": 4000,
+      "churned": 671,
+      "precision": 0.16775,
+      "recall": 0.48729121278140886,
+      "random_expected": 688.5,
+      "lift": 0.9745824255628177
+    }
+  ],
+  "segments": {
+    "Complain": {
+      "0.0": {
+        "customers": 6801,
+        "churned": 1177,
+        "rate": 0.1730627848845758
+      },
+      "1.0": {
+        "customers": 1199,
+        "churned": 200,
+        "rate": 0.16680567139282734
+      }
+    },
+    "SatisfactionScore": {
+      "1.0": {
+        "customers": 1646,
+        "churned": 296,
+        "rate": 0.1798298906439854
+      },
+      "2.0": {
+        "customers": 1578,
+        "churned": 241,
+        "rate": 0.15272496831432192
+      },
+      "3.0": {
+        "customers": 1586,
+        "churned": 286,
+        "rate": 0.18032786885245902
+      },
+      "4.0": {
+        "customers": 1596,
+        "churned": 274,
+        "rate": 0.17167919799498746
+      },
+      "5.0": {
+        "customers": 1594,
+        "churned": 280,
+        "rate": 0.17565872020075282
+      }
+    },
+    "PreferredLoginDevice": {
+      "Mobile": {
+        "customers": 4374,
+        "churned": 766,
+        "rate": 0.1751257430269776
+      },
+      "Tablet": {
+        "customers": 369,
+        "churned": 61,
+        "rate": 0.16531165311653118
+      },
+      "Web": {
+        "customers": 3257,
+        "churned": 550,
+        "rate": 0.16886705557261283
+      }
+    }
+  }
+}
